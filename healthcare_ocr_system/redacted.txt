@@ -1,0 +1,29 @@
+MEDICAL BILL
+Apollo Hospital
+123 Health Street, Chennai, TN 600001
+Phone: (044) 1234-5678
+Patient Information:
+Name: Rajesh Kumar
+DOB: 05/15/1985
+Patient ID: P123456
+Address: 456 Main Road, Chennai
+Bill Details:
+Date: January 3, 2026
+Bill Number: INV-2026-001
+Services Rendered:
+ Consultation
+Rs. 500
+ Blood Test - Complete Blood Count
+Rs. 800
+ X-Ray Chest
+Rs. 1200
+ Medication - Antibiotics
+Rs. 350
+ Room Charges (1 day)
+Rs. 2000
+Total Amount:
+Rs. 4,850
+Payment Method: Insurance - Star Health
+Insurance ID: SH987654321
+Claim Reference: CLM-2026-0123
+

@@ -1,0 +1,12 @@
+{
+    "bill_data": {
+        "patient_name": "Not Found",
+        "bill_no": "Not Found",
+        "date": "Not Found",
+        "total_amount": 0
+    },
+    "claim_result": {
+        "claim_status": "Eligible",
+        "confidence": 0.92
+    }
+}
